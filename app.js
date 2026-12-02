@@ -151,7 +151,6 @@ function buildGameCard(game, recentTimestamp) {
   img.className = 'card-logo-img';
   img.src = game.logo;
   img.alt = `${game.title} logosu`;
-  img.loading = 'lazy';
   img.decoding = 'async';
   img.width = 512;
   img.height = 512;
