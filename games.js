@@ -38,20 +38,6 @@ export const GAMES = [
     accent2: '#a855f7',
   },
   {
-    id: '101gibi',
-    title: 'YÜZBİR!',
-    subtitle: '101 Okey Roguelike',
-    description:
-      '101 Okey taş mekaniklerini deste kurma, jokerler ve çılgın çarpan kombolarıyla buluşturan özgün roguelike.',
-    playUrl: 'https://limbii286-blip.github.io/101gibi/',
-    repoUrl: 'https://github.com/limbii286-blip/101gibi',
-    logo: './assets/logos/yuzbir.png',
-    categories: ['roguelike', 'strateji'],
-    tags: ['Roguelike', 'Masa Oyunu'],
-    accent: '#16a34a',
-    accent2: '#f59e0b',
-  },
-  {
     id: 'lol-esports-manager-',
     title: 'LoL Esports Manager 27',
     subtitle: 'Espor Menajerlik Simülasyonu',
@@ -92,20 +78,6 @@ export const GAMES = [
     tags: ['Platform', 'Trol Tuzak'],
     accent: '#fb923c',
     accent2: '#6366f1',
-  },
-  {
-    id: 'blue-ball',
-    title: 'Blue Ball',
-    subtitle: 'Alacakaranlık Fizik Platform',
-    description:
-      'Işıltılı alacakaranlık çark dünyasında geçen, hassas zıplamalar ve akıcı 2D fizik mekanikleriyle dolu platform macerası.',
-    playUrl: 'https://limbii286-blip.github.io/blue-ball/',
-    repoUrl: 'https://github.com/limbii286-blip/blue-ball',
-    logo: './assets/logos/blue-ball.png',
-    categories: ['platform'],
-    tags: ['Platform', 'Fizik'],
-    accent: '#38bdf8',
-    accent2: '#3b82f6',
   },
   {
     id: 'fin-feast',
