@@ -135,4 +135,18 @@ export const GAMES = [
     accent: '#a855f7',
     accent2: '#f59e0b',
   },
+  {
+    id: 'mythfall',
+    title: 'Mythfall',
+    subtitle: 'Mitolojik Auto-Battler',
+    description:
+      'Yunan, İskandinav, Mısır ve Japon mitolojilerinden birimleri birleştir, sinerji ve kadim kalıntılarla Göksel Arena’yı fethet.',
+    playUrl: 'https://limbii286-blip.github.io/mythfall/',
+    repoUrl: 'https://github.com/limbii286-blip/mythfall',
+    logo: './assets/logos/mythfall.png',
+    categories: ['strateji', 'roguelike'],
+    tags: ['Auto-Battler', 'Strateji'],
+    accent: '#fbbf24',
+    accent2: '#60a5fa',
+  },
 ];

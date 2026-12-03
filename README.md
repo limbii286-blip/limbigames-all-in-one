@@ -22,6 +22,7 @@
 | **Blue Ball** | Platform, Fizik | [Oyna](https://limbii286-blip.github.io/blue-ball/) | [GitHub](https://github.com/limbii286-blip/blue-ball) |
 | **Fin'n Feast** | Arcade, Macera | [Oyna](https://limbii286-blip.github.io/fin-feast/) | [GitHub](https://github.com/limbii286-blip/fin-feast) |
 | **Tailstorm** | Arcade, Roguelike | [Oyna](https://limbii286-blip.github.io/tailstorm/) | [GitHub](https://github.com/limbii286-blip/tailstorm) |
+| **Mythfall** | Auto-Battler, Strateji | [Oyna](https://limbii286-blip.github.io/mythfall/) | [GitHub](https://github.com/limbii286-blip/mythfall) |
 
 ## Yeni Oyun Ekleme
 
