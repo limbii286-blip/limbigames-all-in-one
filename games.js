@@ -70,7 +70,7 @@ export const GAMES = [
     title: 'Pati Firarda',
     subtitle: 'Door Runner',
     description:
-      'Sıcak karton kutusuna ulaşmaya çalışan turuncu kedinin zeki ve aldatıcı tuzaklarla dolu trol platform macerası.',
+      'Sıcak karton kutusuna ulaşmaya çalışan sevimli kedi Eko’nun zeki ve aldatıcı tuzaklarla dolu trol platform macerası.',
     playUrl: 'https://limbii286-blip.github.io/door-runner/',
     repoUrl: 'https://github.com/limbii286-blip/door-runner',
     logo: './assets/logos/pati-firarda.png',
@@ -95,17 +95,17 @@ export const GAMES = [
   },
   {
     id: 'tailstorm',
-    title: 'Tailstorm',
-    subtitle: 'Yılan-Takım Roguelike',
+    title: 'Duckstorm',
+    subtitle: 'Ördek Kafilesi Roguelike',
     description:
-      'Kahraman kuyruğunu büyütüp atılım ve sinerjilerle düşman dalgalarına ve bosslara meydan okuduğun yılan-takım arcade roguelike.',
+      'Gölette yavru ördeklerden oluşan kafileni büyüt, sinerjiler ve atılım kombolarıyla dalgalara ve bosslara meydan oku.',
     playUrl: 'https://limbii286-blip.github.io/tailstorm/',
     repoUrl: 'https://github.com/limbii286-blip/tailstorm',
-    logo: './assets/logos/tailstorm.png',
+    logo: './assets/logos/duckstorm.png',
     categories: ['arcade', 'roguelike'],
     tags: ['Arcade', 'Roguelike'],
-    accent: '#a855f7',
-    accent2: '#f59e0b',
+    accent: '#3a825b',
+    accent2: '#ffd166',
   },
   {
     id: 'mythfall',
