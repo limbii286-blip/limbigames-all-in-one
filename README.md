@@ -20,7 +20,6 @@
 | **Pati Firarda** | Platform, Trol Tuzak | [Oyna](https://limbii286-blip.github.io/door-runner/) | [GitHub](https://github.com/limbii286-blip/door-runner) |
 | **Fin'n Feast** | Arcade, Macera | [Oyna](https://limbii286-blip.github.io/fin-feast/) | [GitHub](https://github.com/limbii286-blip/fin-feast) |
 | **Duckstorm** | Arcade, Roguelike | [Oyna](https://limbii286-blip.github.io/tailstorm/) | [GitHub](https://github.com/limbii286-blip/tailstorm) |
-| **Mythfall** | Auto-Battler, Strateji | [Oyna](https://limbii286-blip.github.io/mythfall/) | [GitHub](https://github.com/limbii286-blip/mythfall) |
 
 ## Yeni Oyun Ekleme
 
